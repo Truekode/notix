@@ -1,3 +1,5 @@
+ТЕСТОВОЕ ЗАДАНИЕ NOTIX GAMES
+
 # Notix — Search Demo (Next.js + TypeScript, FSD)
 
 ## Запуск
